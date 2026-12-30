@@ -35,9 +35,11 @@ plus build logs and iteration specs under [`logs/`](logs/).
 | [v10.3](steel-trap-v10.3.html) | 2026-12-30 | 845,451 | Center plus removed, image can appear in middle cell, logo looks like a real steel jaw trap |
 | [v10.4](steel-trap-v10.4.html) | 2026-12-30 | 850,050 | Mode words turn green when correct, red when incorrect (all modalities incl. Color) |
 | [v10.5](steel-trap-v10.5.html) | 2026-12-30 | 850,702 | Images appear in all nine boxes incl. middle (image-only no longer pinned to center) |
+| [v10.6](steel-trap-v10.6.html) | 2026-12-30 | 854,082 | Session time uncapped (speed/trials/duration), hours+minutes+seconds readout everywhere |
+| [v10.7](steel-trap-v10.7.html) | 2026-12-30 | 857,162 | Three total time readouts: total seconds · total minutes · total hours (decimal), clean typography |
 
 Build logs: [`logs/BUILD-LOG-v2.md`](logs/BUILD-LOG-v2.md) …
-[`logs/BUILD-LOG-v10.5.md`](logs/BUILD-LOG-v10.5.md), plus iteration specs
+[`logs/BUILD-LOG-v10.7.md`](logs/BUILD-LOG-v10.7.md), plus iteration specs
 `logs/ITERATION-*-SPEC.md`.
 
 Notes:

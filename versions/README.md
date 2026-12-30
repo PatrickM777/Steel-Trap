@@ -5,7 +5,7 @@ Download any file and open it in a browser to play that version. No install,
 no server, works offline.
 
 `main` branch holds **v1** (the Gemini original, preserved verbatim).
-This `all-versions` branch holds **v2 through v10.5**, one file per version,
+This `all-versions` branch holds **v2 through v10.8**, one file per version,
 plus build logs and iteration specs under [`logs/`](logs/).
 
 | Version | Date | Size (bytes) | What changed |
@@ -37,9 +37,10 @@ plus build logs and iteration specs under [`logs/`](logs/).
 | [v10.5](steel-trap-v10.5.html) | 2026-12-30 | 850,702 | Images appear in all nine boxes incl. middle (image-only no longer pinned to center) |
 | [v10.6](steel-trap-v10.6.html) | 2026-12-30 | 854,082 | Session time uncapped (speed/trials/duration), hours+minutes+seconds readout everywhere |
 | [v10.7](steel-trap-v10.7.html) | 2026-12-30 | 857,162 | Three total time readouts: total seconds · total minutes · total hours (decimal), clean typography |
+| [v10.8](steel-trap-v10.8.html) | 2026-12-30 | 864,307 | Play-screen left column redesigned: Session / ESC Exit / time readout in separate breathing zones, no overlap |
 
 Build logs: [`logs/BUILD-LOG-v2.md`](logs/BUILD-LOG-v2.md) …
-[`logs/BUILD-LOG-v10.7.md`](logs/BUILD-LOG-v10.7.md), plus iteration specs
+[`logs/BUILD-LOG-V10.8.md`](logs/BUILD-LOG-V10.8.md), plus iteration specs
 `logs/ITERATION-*-SPEC.md`.
 
 Notes:

@@ -5,7 +5,7 @@ Download any file and open it in a browser to play that version. No install,
 no server, works offline.
 
 `main` branch holds **v1** (the Gemini original, preserved verbatim).
-This `all-versions` branch holds **v2 through v10.2**, one file per version,
+This `all-versions` branch holds **v2 through v10.4**, one file per version,
 plus build logs and iteration specs under [`logs/`](logs/).
 
 | Version | Date | Size (bytes) | What changed |
@@ -32,9 +32,11 @@ plus build logs and iteration specs under [`logs/`](logs/).
 
 | [v10.1](steel-trap-v10.1.html) | 2026-12-30 | 841,972 | ESC Exit spacing fixed (own zone, 48px clear air); key picking fixed with big "Press a key" prompt |
 | [v10.2](steel-trap-v10.2.html) | 2026-12-30 | 843,006 | Space on Play always begins session (keyboard highlight no longer intercepts); Enter activates shortcuts |
+| [v10.3](steel-trap-v10.3.html) | 2026-12-30 | 845,451 | Center plus removed, image can appear in middle cell, logo looks like a real steel jaw trap |
+| [v10.4](steel-trap-v10.4.html) | 2026-12-30 | 850,050 | Mode words turn green when correct, red when incorrect (all modalities incl. Color) |
 
 Build logs: [`logs/BUILD-LOG-v2.md`](logs/BUILD-LOG-v2.md) …
-[`logs/BUILD-LOG-v10.2.md`](logs/BUILD-LOG-v10.2.md), plus iteration specs
+[`logs/BUILD-LOG-v10.4.md`](logs/BUILD-LOG-v10.4.md), plus iteration specs
 `logs/ITERATION-*-SPEC.md`.
 
 Notes:

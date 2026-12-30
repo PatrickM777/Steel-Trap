@@ -1,0 +1,44 @@
+# Steel Trap — All Versions
+
+Every build of Steel Trap as its own separate, self-contained HTML file.
+Download any file and open it in a browser to play that version. No install,
+no server, works offline.
+
+`main` branch holds **v1** (the Gemini original, preserved verbatim).
+This `all-versions` branch holds **v2 through v10.2**, one file per version,
+plus build logs and iteration specs under [`logs/`](logs/).
+
+| Version | Date | Size (bytes) | What changed |
+|---|---|---:|---|
+| [v2](steel-trap-v2.html) | 2026-11-11 | 176,502 | First merged build: combinable modes, honest labels, salted-hash local profiles |
+| [v3](steel-trap-v3.html) | 2026-11-11 | 268,643 | Iteration 2 features |
+| [v4](steel-trap-v4.html) | 2026-11-11 | 407,585 | Setup screen, SPECT brain view, block sequence-reversal, arithmetic, mirror-match, media folders, hovering-camera 3D |
+| [v5](steel-trap-v5.html) | 2026-11-11 | 410,891 | Independent per-channel distractor rates |
+| [v6](steel-trap-v6.html) | 2026-11-11 | 460,607 | Video-clip mode (IndexedDB), custom data + similarity groups for all modes |
+| [v7](steel-trap-v7.html) | 2026-12-28 | 513,380 | Fresh never-repeating sets, session archive + libraries, complexity/similarity knobs, moving-camera 3D blocks, rotating images |
+| [v8](steel-trap-v8.html) | 2026-12-28 | 599,614 | Own uploads, Emotional Impact mode, brain-frequency audio (Experimental) |
+| [v8.1](steel-trap-v8.1.html) | 2026-12-28 | 608,841 | Saved setups with name + description, last-used settings auto-restore |
+| [v9](steel-trap-v9.html) | 2026-12-28 | 653,269 | Brain Workshop look/layout: white, plain, thin grid, paged monospace settings, light/dark |
+| [v9.1](steel-trap-v9.1.html) | 2026-12-28 | 657,542 | Fixed setup page mixing with game page; exactly one screen at a time |
+| [v9.2](steel-trap-v9.2.html) | 2026-12-29 | 668,549 | Sound sets per channel, in-session stimulus/feedback polish, mode naming |
+| [v9.3](steel-trap-v9.3.html) | 2026-12-29 | 678,482 | Increment system on every adjustable % (checked = equal divisions of 100%, unchecked = 1%) |
+| [v9.4](steel-trap-v9.4.html) | 2026-12-29 | 691,512 | Spacing polish, true back-stack navigation with "← Back (Esc)" |
+| [v9.5](steel-trap-v9.5.html) | 2026-12-29 | 691,640 | Fixed Esc silently discarding settings changes (image+position bug) |
+| [v9.6](steel-trap-v9.6.html) | 2026-12-29 | 726,070 | Score saving fixed; Games Played records with settings, speed, per-mode right/wrong/% |
+| [v9.7](steel-trap-v9.7.html) | 2026-12-30 | 759,997 | Records in Scores + Games Played, per-mode interference %, "Stopped early", new logo, full keyboard control, clean objective text |
+| [v9.8](steel-trap-v9.8.html) | 2026-12-30 | 793,805 | Key bindings next to each modality (multiple keys per mode), 6 audio channels, rotation 0–360° in 1° steps |
+| [v9.9](steel-trap-v9.9.html) | 2026-12-30 | 827,619 | Training Grounds: 8 tiers, goal tracks, placement test, adaptive suggestions/live adaptation |
+| [v10](steel-trap-v10.html) | 2026-12-30 | 834,749 | Full-screen audit: Nutrition/empty spots fixed, scroll reset, empty-state messages |
+
+| [v10.1](steel-trap-v10.1.html) | 2026-12-30 | 841,972 | ESC Exit spacing fixed (own zone, 48px clear air); key picking fixed with big "Press a key" prompt |
+| [v10.2](steel-trap-v10.2.html) | 2026-12-30 | 843,006 | Space on Play always begins session (keyboard highlight no longer intercepts); Enter activates shortcuts |
+
+Build logs: [`logs/BUILD-LOG-v2.md`](logs/BUILD-LOG-v2.md) …
+[`logs/BUILD-LOG-v10.2.md`](logs/BUILD-LOG-v10.2.md), plus iteration specs
+`logs/ITERATION-*-SPEC.md`.
+
+Notes:
+- The desktop shortcut icon (`steel-trap.ico`) is a binary file and is not
+  included in this snapshot.
+- Records/settings save in the browser per file/profile; always open the
+  same copy so your games accumulate in one place.

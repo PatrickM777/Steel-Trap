@@ -5,7 +5,7 @@ Download any file and open it in a browser to play that version. No install,
 no server, works offline.
 
 `main` branch holds **v1** (the Gemini original, preserved verbatim).
-This `all-versions` branch holds **v2 through v10.9**, one file per version,
+This `all-versions` branch holds **v2 through v10.10**, one file per version,
 plus build logs and iteration specs under [`logs/`](logs/).
 
 | Version | Date | Size (bytes) | What changed |
@@ -40,8 +40,10 @@ plus build logs and iteration specs under [`logs/`](logs/).
 | [v10.8](steel-trap-v10.8.html) | 2026-12-30 | 864,307 | Play-screen left column redesigned: Session / ESC Exit / time readout in separate breathing zones, no overlap |
 | [v10.9](steel-trap-v10.9.html) | 2026-12-30 | 864,079 | Mode-word feedback refined: word itself turns green on correct press, red on wrong press or missed match; no checkmark/X markers |
 
+| [v10.10](steel-trap-v10.10.html) | 2026-12-30 | 867,921 | Mode-word feedback timing fixed: colors exactly once per trial at the right moment (no double-flash into next trial), green only on correct press, red on wrong press or miss, no checkmark/X |
+
 Build logs: [`logs/BUILD-LOG-v2.md`](logs/BUILD-LOG-v2.md) …
-[`logs/BUILD-LOG-V10.9.md`](logs/BUILD-LOG-V10.8.md), plus iteration specs
+[`logs/BUILD-LOG-V10.10.md`](logs/BUILD-LOG-V10.10.md), plus iteration specs
 `logs/ITERATION-*-SPEC.md`.
 
 Notes:

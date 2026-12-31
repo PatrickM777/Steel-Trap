@@ -5,7 +5,7 @@ Download any file and open it in a browser to play that version. No install,
 no server, works offline.
 
 `main` branch holds **v1** (the Gemini original, preserved verbatim).
-This `all-versions` branch holds **v2 through v10.12**, one file per version,
+This `all-versions` branch holds **v2 through v10.13**, one file per version,
 plus build logs and iteration specs under [`logs/`](logs/).
 
 | Version | Date | Size (bytes) | What changed |
@@ -44,9 +44,10 @@ plus build logs and iteration specs under [`logs/`](logs/).
 
 | [v10.11](steel-trap-v10.11.html) | 2026-12-30 | 884,100 | Borderless images (no square border/frame anywhere), old image set kept and redrawn richer, new Trap Crew character cast (12 similar-but-unique characters) + fresh character generation |
 | [v10.12](steel-trap-v10.12.html) | 2026-12-30 | 928,984 | Resume exactly where you left off after accidental close (autosave every trial, resume prompt, unscored warm-up before scoring resumes), one game record with parts (per-part times, scores, per-mode scores) |
+| [v10.13](steel-trap-v10.13.html) | 2026-12-30 | 940,160 | Trap Crew characters impossible to miss: clear section on Images page with Characters only / Classics only / Both, real crew at any similarity/complexity |
 
 Build logs: [`logs/BUILD-LOG-v2.md`](logs/BUILD-LOG-v2.md) …
-[`logs/BUILD-LOG-V10.11.md`](logs/BUILD-LOG-V10.11.md), plus iteration specs
+[`logs/BUILD-LOG-V10.13.md`](logs/BUILD-LOG-V10.13.md), plus iteration specs
 `logs/ITERATION-*-SPEC.md`.
 
 Notes:

@@ -50,9 +50,10 @@ plus build logs and iteration specs under [`logs/`](logs/).
 | [v10.15](steel-trap-v10.15.html) | 2026-12-30 | 997,245 | 0.5 half-step increments obvious on every similarity/complexity control: one-decimal values (2.0/2.5/3.0), tick bar, −0.5/+0.5 steppers, F7/F9 keys |
 | [v10.16](steel-trap-v10.16.html) | 2026-12-30 | 997,380 | Similarity/complexity controls off the main screen (clean Play screen, only Images word shows); 0.5 half-step adjustment inside Images/Sounds/Emotional settings pages |
 | [v10.17](steel-trap-v10.17.html) | 2026-12-30 | 996,449 | Ugly tick bar removed; similarity/complexity rows look and adjust exactly like interference (clean row, click/arrow 0.5 steps); standing rules: no ugly bars, no crowding of words ever |
+| [v10.18](steel-trap-v10.18.html) | 2026-12-30 | 1,000,004 | High-similarity identity trait is now an emblem (star/heart/bolt/moon/flower/leaf/diamond/crown), not a dot: chest badge → hat pin → tiny chest pin as similarity climbs to 10 |
 
 Build logs: [`logs/BUILD-LOG-v2.md`](logs/BUILD-LOG-v2.md) …
-[`logs/BUILD-LOG-V10.17.md`](logs/BUILD-LOG-V10.17.md), plus iteration specs
+[`logs/BUILD-LOG-V10.18.md`](logs/BUILD-LOG-V10.18.md), plus iteration specs
 `logs/ITERATION-*-SPEC.md`.
 
 Notes:

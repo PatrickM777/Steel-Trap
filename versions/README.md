@@ -5,7 +5,7 @@ Download any file and open it in a browser to play that version. No install,
 no server, works offline.
 
 `main` branch holds **v1** (the Gemini original, preserved verbatim).
-This `all-versions` branch holds **v2 through v10.15**, one file per version,
+This `all-versions` branch holds **v2 through v10.16**, one file per version,
 plus build logs and iteration specs under [`logs/`](logs/).
 
 | Version | Date | Size (bytes) | What changed |
@@ -48,9 +48,10 @@ plus build logs and iteration specs under [`logs/`](logs/).
 
 | [v10.14](steel-trap-v10.14.html) | 2026-12-30 | 989,716 | Similarity/complexity rebuilt dramatic on 0.5–10 scale (20 half-steps): similarity 10 = near-identical, one tiny trait apart; complexity 10 = maximal detail; near-twin lures |
 | [v10.15](steel-trap-v10.15.html) | 2026-12-30 | 997,245 | 0.5 half-step increments obvious on every similarity/complexity control: one-decimal values (2.0/2.5/3.0), tick bar, −0.5/+0.5 steppers, F7/F9 keys |
+| [v10.16](steel-trap-v10.16.html) | 2026-12-30 | 997,380 | Similarity/complexity controls off the main screen (clean Play screen, only Images word shows); 0.5 half-step adjustment inside Images/Sounds/Emotional settings pages |
 
 Build logs: [`logs/BUILD-LOG-v2.md`](logs/BUILD-LOG-v2.md) …
-[`logs/BUILD-LOG-V10.15.md`](logs/BUILD-LOG-V10.15.md), plus iteration specs
+[`logs/BUILD-LOG-V10.16.md`](logs/BUILD-LOG-V10.16.md), plus iteration specs
 `logs/ITERATION-*-SPEC.md`.
 
 Notes:
